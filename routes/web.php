@@ -203,7 +203,7 @@ Route::group([
     Route::post('/updateOrcreate', 'updateOrcreate')->name('updateOrcreate')->middleware(checkAccess::class . ':aboutUs');
     Route::get('/aboutUs', 'index')->name('list')->middleware(checkAccess::class . ':aboutUs');
     Route::get('/delete/{aboutUs}', 'delete')->name('delete')->middleware(checkAccess::class . ':aboutUs');
-    Route::get('/clientList', 'clientList')->name('clientList')->withoutMiddleware([AuthMiddleware::class]);
+    Route::get('/', 'clientList')->name('clientList')->withoutMiddleware([AuthMiddleware::class]);
 });
 
 ///contactUs

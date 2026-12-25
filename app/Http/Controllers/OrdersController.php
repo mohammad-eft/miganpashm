@@ -457,7 +457,7 @@ class OrdersController extends Controller
                     'attributes' => [
                         'order_code' => '100' . $order->id,
                     ],
-                    'recipient' => $phoneNumber,
+                    'recipient' => '09147794595',
                     'line_number' => '50002178584000',
                     'number_format' => 'english'
                 ];
