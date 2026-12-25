@@ -21,6 +21,11 @@ class AboutUsController extends Controller
     {
         $id = $request->id ?? 1;
         $aboutUs = aboutUs::find($id);
+        
+        if($aboutUs->image){
+            Storage::disk('public')->delete($aboutUs->image);
+        }
+        
         $data = [
             'title' => $request->title,
             'description' => $request->description,
@@ -31,7 +36,8 @@ class AboutUsController extends Controller
             if ($aboutUs && $aboutUs->image) {
                 Storage::disk('public')->delete($aboutUs->image);
             }
-            $data['image'] = $request->file('image')->store('aboutUs', 'public');
+            $name = time().$request->image->getClientOriginalName();
+            $data['image'] = $request->image->storeAs('about', $name, 'public');
         }
         aboutUs::updateOrCreate(
             ['id' => $id],
