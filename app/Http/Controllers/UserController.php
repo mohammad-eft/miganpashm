@@ -429,11 +429,11 @@ class UserController extends Controller
             curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'POST');
             curl_setopt($ch, CURLOPT_HTTPHEADER, [
                 'Accept: application/json',
-                'Api-Key: osgFftrhVdgwBgUCTgKpESk2mNzHBoIVfCm7cFIj6CMZZPcYSf',
+                'Api-Key: M1MIQPQ9s85i6dxdzTeRGx9t87AtRQJlXNiu01e7awuQz94TkI',
                 'Content-Type: application/json'
             ]);
             $payload = [
-                'code' => 'r7wOuTW7lk',
+                'code' => 'Zc7ddV99GQ',
                 'attributes' => [
                     'activation_code' => $code,
                 ],
@@ -503,11 +503,11 @@ class UserController extends Controller
             curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'POST');
             curl_setopt($ch, CURLOPT_HTTPHEADER, [
                 'Accept: application/json',
-                'Api-Key: osgFftrhVdgwBgUCTgKpESk2mNzHBoIVfCm7cFIj6CMZZPcYSf',
+                'Api-Key: M1MIQPQ9s85i6dxdzTeRGx9t87AtRQJlXNiu01e7awuQz94TkI',
                 'Content-Type: application/json'
             ]);
             $payload = [
-                'code' => 'r7wOuTW7lk',
+                'code' => 'Zc7ddV99GQ',
                 'attributes' => [
                     'activation_code' => $code,
                 ],
