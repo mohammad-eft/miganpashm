@@ -59,7 +59,7 @@
                 
                     <img
                         src="{{ asset('storage/' . ( isset($setting['logo']) ? $setting['logo'] : 'default.png' )) }}"
-                        alt="شهر پشم"
+                        alt="میگان پشم"
                         class="h-full w-full object-contain max-w-20 max-h-auto"
                     >
                 </a>
@@ -158,7 +158,7 @@
                 
                     <img
                         src="{{ asset('storage/' . ( isset($setting['logo']) ? $setting['logo'] : 'default.png' )) }}"
-                        alt="شهر پشم"
+                        alt="میگان پشم"
                         class="h-full w-full object-contain max-w-20 max-h-auto mr-20 lg:mr-0"
                     >
                 </a>
@@ -260,7 +260,7 @@
             <div class="relative flex h-dvh w-2/3 translate-x-full flex-col items-center bg-white transition-all duration-300 ease-in-out" onclick="event.stopPropagation()">
                 <div class="flex h-20 w-11/12 items-center justify-center">
                     <a href="{{ route('home') }}" class="flex h-full w-2/3 items-center justify-center">
-                        <img src="{{ asset('storage/' . ( isset($setting['logo']) ? $setting['logo'] : 'default.png' )) }}" alt="شهر پشم" class="h-full w-full object-contain">
+                        <img src="{{ asset('storage/' . ( isset($setting['logo']) ? $setting['logo'] : 'default.png' )) }}" alt="میگان پشم" class="h-full w-full object-contain">
                     </a>
                     <button type="button" onclick="hamburger_menu('close')" class="absolute left-4 top-6 text-2xl" aria-label="بستن منو">×</button>
                 </div>

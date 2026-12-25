@@ -1,7 +1,7 @@
 
 @extends('admin.app.dashboard')
 
-@section('title', 'شهرپشم | ویرایش اطلاعات کاربری')
+@section('title', 'میگان پشم | ویرایش اطلاعات کاربری')
 
 @section('content')
 

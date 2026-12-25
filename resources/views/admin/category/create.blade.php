@@ -1,5 +1,5 @@
 @extends('admin.app.dashboard')
-@section('title', 'شهرپشم | ایجاد دسته')
+@section('title', 'میگان پشم | ایجاد دسته')
 @section('content')
     <style>
         /* ===== پالت رنگی Ecommerce ===== */

@@ -1,5 +1,5 @@
 @extends('app.document')
-@section('title', 'شهر پشم | پرداخت')
+@section('title', 'میگان پشم | پرداخت')
 @section('content')
     <style>
         .card-glow {

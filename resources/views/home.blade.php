@@ -1,6 +1,6 @@
 @extends('app.document')
 
-@section('title', 'فروشگاه شهرپشم')
+@section('title', 'فروشگاه میگان پشم')
 
 @section('content')
 <script>window.footerPhone = @json($setting['footerPhone'] ?? '');</script>
@@ -164,11 +164,11 @@
 
             <!-- Background Image -->
             <div class="absolute inset-0 -z-20">
-                <img src="{{ asset('storage/' . $setting['heroBanner']) }}" alt="محصولات پشمی شهر پشم"
+                <img src="{{ asset('storage/' . $setting['heroBanner']) }}" alt="محصولات پشمی میگان پشم"
                     class="h-full w-full bg-contain bg-no-repeat bg-bottom hidden md:flex">
             </div>
             <div class="absolute inset-0 -z-20">
-                <img {{-- src="hero_mobile.png" --}} src="{{ asset('img/hero_mobile.png') }}" alt="محصولات پشمی شهر پشم"
+                <img {{-- src="hero_mobile.png" --}} src="{{ asset('img/hero_mobile.png') }}" alt="محصولات پشمی میگان پشم"
                     class="h-full w-full bg-contain bg-no-repeat bg-bottom flex md:hidden">
             </div>
 
@@ -380,7 +380,7 @@
                         <span class="w-12 sm:w-28 h-px bg-[#B5A58C]"></span>
 
                         <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-[#174B35]">
-                            چرا شهرپشم؟
+                            چرا میگان پشم؟
                         </h2>
 
                         <span class="w-12 sm:w-28 h-px bg-[#B5A58C]"></span>
@@ -407,7 +407,7 @@
                         </video>
 
                         <!-- Play Button -->
-                        <button type="button" aria-label="پخش ویدئوی معرفی شهرپشم"
+                        <button type="button" aria-label="پخش ویدئوی معرفی میگان پشم"
                             class="group absolute left-1/2 top-1/2
                         -translate-x-1/2 -translate-y-1/2
                         flex items-center justify-center
@@ -444,7 +444,7 @@
                     <div class="text-center lg:text-right py-4 sm:py-8">
 
                         <h3 class="text-2xl sm:text-3xl lg:text-4xl font-black text-[#15523A] mb-4">
-                            داستان شهرپشم
+                            داستان میگان پشم
                         </h3>
 
                         <h4 class="text-lg sm:text-xl lg:text-2xl font-bold text-[#174B35] mb-5">
@@ -997,7 +997,7 @@
 
         <img
             src="{{ asset('storage/'.$setting['secondBanner']) }}"
-            alt="درباره شهرپشم"
+            alt="درباره میگان پشم"
             loading="lazy"
             class="absolute inset-0 h-full w-full object-cover object-left"
         >
@@ -1007,7 +1007,7 @@
         <div class="absolute right-0 top-0 z-10 flex h-full w-[52%] flex-col items-start justify-center gap-2 px-4 sm:px-8 text-right">
 
             <span class="text-xs font-bold text-[#8B795D]">
-                درباره شهرپشم
+                درباره میگان پشم
             </span>
 
             <h2 class="text-lg sm:text-2xl font-black leading-relaxed text-[#1E3F34]">

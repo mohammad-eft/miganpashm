@@ -1,5 +1,5 @@
 @extends('admin.app.dashboard')
-@section('title', 'شهرپشم | ایجاد محصول')
+@section('title', 'میگان پشم | ایجاد محصول')
 @section('content')
 
 <div id="successMessage"
