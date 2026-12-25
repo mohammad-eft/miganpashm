@@ -126,7 +126,7 @@
                                         {{-- Show Product --}}
                                         <a
                                             href="{{ route('product.show', $favorite->id) }}"
-                                            class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-gray-900 px-4 py-2.5 text-xs font-semibold text-white transition duration-300 hover:bg-rose-600 sm:px-5">
+                                            class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-gray-900 px-4 py-2.5 text-xs font-bold text-white transition duration-300 hover:bg-rose-600 sm:px-5">
 
                                             مشاهده محصول
 
@@ -191,7 +191,7 @@
 
             <a
                 href="{{ route('product.index') }}"
-                class="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-gray-900 px-6 py-3 text-sm font-semibold text-white shadow-sm transition duration-300 hover:bg-rose-600">
+                class="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-gray-900 px-6 py-3 text-sm font-bold text-white shadow-sm transition duration-300 hover:bg-rose-600">
 
                 مشاهده محصولات
 

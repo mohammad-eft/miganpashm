@@ -213,7 +213,7 @@
                             <span class="text-gray-600">
                                 حساب کاربری ندارید؟
                                 <a href="{{ route('signup') }}"
-                                   class="text-[#1E3F34] font-semibold hover:[#1E3F34] transition-colors mr-1">
+                                   class="text-[#1E3F34] font-bold hover:[#1E3F34] transition-colors mr-1">
                                     ثبت نام کنید!
                                 </a>
                             </span>

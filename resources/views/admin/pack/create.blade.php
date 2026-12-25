@@ -710,14 +710,14 @@
                     </div>
 
                     <div class="flex items-center justify-between gap-3 rounded-xl bg-[#f8f9fb] p-3 mt-3">
-                        <span class="text-sm font-semibold text-[#465F56]">فعال بودن پکیج</span>
+                        <span class="text-sm font-bold text-[#465F56]">فعال بودن پکیج</span>
                         <label for="is_active" class="pf-switch mb-0">
                             <input type="checkbox" name="is_active" value="1" id="is_active" @checked($errors->any() ? old('is_active') : true)>
                             <span></span><span></span>
                         </label>
                     </div>
                     <div class="flex items-center justify-between gap-3 rounded-xl bg-[#f8f9fb] p-3 mt-3">
-                        <span class="text-sm font-semibold text-[#465F56]">نمایش در خانه</span>
+                        <span class="text-sm font-bold text-[#465F56]">نمایش در خانه</span>
                         <label for="show_in_home" class="pf-switch mb-0">
                             <input type="checkbox" name="show_in_home" value="1" id="show_in_home" @checked($errors->any() ? old('show_in_home') : false)>
                             <span></span><span></span>

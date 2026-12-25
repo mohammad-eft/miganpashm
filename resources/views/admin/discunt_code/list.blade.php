@@ -574,7 +574,7 @@
 
                         {{-- عنوان --}}
                         <td>
-                            <span class="font-semibold" style="color: var(--ecommerce-text);">
+                            <span class="font-bold" style="color: var(--ecommerce-text);">
                                 {{ $code->title }}
                             </span>
                         </td>
@@ -598,11 +598,11 @@
                         {{-- مقدار تخفیف --}}
                         <td>
                             @if($code->discunt_type === 'percent')
-                                <span class="font-semibold" style="color: var(--ecommerce-text);">
+                                <span class="font-bold" style="color: var(--ecommerce-text);">
                                     {{ $code->percent ?? $code->discunt_value }} %
                                 </span>
                             @else
-                                <span class="font-semibold" style="color: var(--ecommerce-text);">
+                                <span class="font-bold" style="color: var(--ecommerce-text);">
                                     {{ number_format((float) ($code->number ?? $code->discunt_value)) }} تومان
                                 </span>
                             @endif

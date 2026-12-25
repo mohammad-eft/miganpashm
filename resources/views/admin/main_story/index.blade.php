@@ -402,7 +402,7 @@
                             <img class="w-[100px] h-[50px] rounded-[15px] object-cover" src="{{asset('storage/main_story/' . $main_story->img)}}" alt="">
                         </td>
                         <td>
-                            <div class="font-semibold" style="color: var(--ecommerce-text);">{{$main_story->title}}</div>
+                            <div class="font-bold" style="color: var(--ecommerce-text);">{{$main_story->title}}</div>
                         </td>
                         <td class="hidden md:table-cell">
                             @if($main_story->summry)

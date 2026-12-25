@@ -13,10 +13,10 @@
         }
     </script>
     <style>
-        @font-face{font-family:Kufi;src:url('./assets/fonts/NotoKufiArabic-Regular.ttf') format('truetype');font-weight:400}
-        @font-face{font-family:Kufi;src:url('./assets/fonts/NotoKufiArabic-Medium.ttf') format('truetype');font-weight:500}
-        @font-face{font-family:Kufi;src:url('./assets/fonts/NotoKufiArabic-Bold.ttf') format('truetype');font-weight:700}
-        @font-face{font-family:Kufi;src:url('./assets/fonts/NotoKufiArabic-ExtraBold.ttf') format('truetype');font-weight:800}
+        @font-face{font-family:Kufi;src:url('./assets/fonts/NotoKufiArabic-Regular.ttf') format('truetype');font-weight:bold}
+        @font-face{font-family:Kufi;src:url('./assets/fonts/NotoKufiArabic-Medium.ttf') format('truetype');font-weight:bold}
+        @font-face{font-family:Kufi;src:url('./assets/fonts/NotoKufiArabic-Bold.ttf') format('truetype');font-weight:bold}
+        @font-face{font-family:Kufi;src:url('./assets/fonts/NotoKufiArabic-ExtraBold.ttf') format('truetype');font-weight:bold}
         html{scroll-behavior:smooth}
         body{font-family:Kufi,Tahoma,sans-serif}
         .container-x{width:min(1180px,calc(100% - 32px));margin-inline:auto}

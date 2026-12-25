@@ -277,7 +277,7 @@
                         </svg>
                     </a>
                     {{-- <a href="{{ $setting['heroSecondaryButtonLink'] }}"
-                           class="rounded-xl border border-[#1b4035]/25 bg-white/50 px-7 py-4 text-sm font-semibold text-[#1b4035] backdrop-blur-md transition-all duration-300 hover:bg-white">
+                           class="rounded-xl border border-[#1b4035]/25 bg-white/50 px-7 py-4 text-sm font-bold text-[#1b4035] backdrop-blur-md transition-all duration-300 hover:bg-white">
                             {{ $setting['heroSecondaryButton'] }}
                         </a> --}}
                 </div>

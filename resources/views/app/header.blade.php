@@ -89,7 +89,7 @@
                         class="relative text-sm {{ Route::is('aboutUs.*') ? 'text-[#1b4035] after:absolute after:-bottom-3 after:right-0 after:h-0.5 after:w-full after:bg-[#d8a77b]' : 'text-black' }} transition-colors">
                         درباره ما
                     </a>
-                    <a href="{{ route('home') }}" class="relative text-sm font-semibold text-[#1b4035] after:absolute after:-bottom-3 after:right-0 after:h-0.5 after:w-full after:bg-[#d8a77b]">خانه</a>
+                    <a href="{{ route('home') }}" class="relative text-sm font-bold text-[#1b4035] after:absolute after:-bottom-3 after:right-0 after:h-0.5 after:w-full after:bg-[#d8a77b]">خانه</a>
                     <a href="{{ route('product.index') }}" class="text-sm text-white transition-colors hover:text-[#1b4035]">محصولات</a>
                     <a href="{{ route('category.index') }}" class="text-sm text-white transition-colors hover:text-[#1b4035]">دسته‌بندی‌ها</a>
                     <a href="{{ route('contactUs.create') }}" class="text-sm text-white transition-colors hover:text-[#1b4035]">تماس با ما</a>
@@ -188,7 +188,7 @@
                         class="relative text-sm {{ Route::is('aboutUs.*') ? 'text-[#1b4035] after:absolute after:-bottom-3 after:right-0 after:h-0.5 after:w-full after:bg-[#d8a77b]' : 'text-black' }} transition-colors">
                         درباره ما
                     </a>
-                    {{-- <a href="{{ route('home') }}" class="relative text-sm font-semibold text-[#1b4035] after:absolute after:-bottom-3 after:right-0 after:h-0.5 after:w-full after:bg-[#d8a77b]">خانه</a>
+                    {{-- <a href="{{ route('home') }}" class="relative text-sm font-bold text-[#1b4035] after:absolute after:-bottom-3 after:right-0 after:h-0.5 after:w-full after:bg-[#d8a77b]">خانه</a>
                     <a href="{{ route('product.index') }}" class="text-sm text-white transition-colors hover:text-[#1b4035]">محصولات</a>
                     <a href="{{ route('category.index') }}" class="text-sm text-white transition-colors hover:text-[#1b4035]">دسته‌بندی‌ها</a>
                     <a href="{{ route('contactUs.create') }}" class="text-sm text-white transition-colors hover:text-[#1b4035]">تماس با ما</a>

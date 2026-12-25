@@ -420,7 +420,7 @@
                             <span class="project-category-badge">#{{$story->id}}</span>
                         </td>
                         <td>
-                            <div class="font-semibold" style="color: var(--ecommerce-text);">{{$story->title}}</div>
+                            <div class="font-bold" style="color: var(--ecommerce-text);">{{$story->title}}</div>
                         </td>
                         <td class="hidden md:table-cell">
                             @if($story->summry)
