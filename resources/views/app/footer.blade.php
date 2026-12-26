@@ -206,17 +206,17 @@
 
             <p class="text-sm text-gray-300">
                 پشتیبانی:
-                <a href="tel:09038649953" dir="ltr"
+                <a href="tel:09147794595" dir="ltr"
                 class="font-bold text-white hover:text-green-300 transition">
-                    09038649953
+                    09147794595
                 </a>
             </p>
 
             <p class="text-sm text-gray-300">
                 ارتباط با مشاوران و خرید:
-                <a href="tel:09373924987" dir="ltr"
+                <a href="tel:09147794595" dir="ltr"
                 class="font-bold text-white hover:text-green-300 transition">
-                    09373924987
+                    09147794595
                 </a>
             </p>
 
